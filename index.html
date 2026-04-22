@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Used Car Sales - Find Your Perfect Ride</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚗 CarHub</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Find Your Dream Used Car</h2>
+            <p>Trusted quality vehicles at unbeatable prices</p>
+            <button class="cta-button" onclick="document.getElementById('inventory').scrollIntoView({behavior: 'smooth'})">Browse Inventory</button>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <h3>Search Vehicles</h3>
+            <div class="search-filters">
+                <input type="text" id="searchInput" placeholder="Search by make, model, or year..." class="search-input">
+                <select id="priceFilter" class="filter-select">
+                    <option value="">All Prices</option>
+                    <option value="5000">Under $5,000</option>
+                    <option value="10000">Under $10,000</option>
+                    <option value="20000">Under $20,000</option>
+                    <option value="50000">Under $50,000</option>
+                </select>
+                <button class="search-button" onclick="filterCars()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Section -->
+    <section id="inventory" class="inventory">
+        <div class="container">
+            <h2>Featured Inventory</h2>
+            <div class="cars-grid" id="carsGrid">
+                <!-- Cars will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <p>Welcome to CarHub, your trusted source for quality used vehicles. With over 20 years of experience in the automotive industry, we pride ourselves on offering:</p>
+                <ul class="features-list">
+                    <li>✅ Thoroughly inspected vehicles</li>
+                    <li>✅ Transparent pricing</li>
+                    <li>✅ Extended warranty options</li>
+                    <li>✅ Flexible financing plans</li>
+                    <li>✅ Professional customer service</li>
+                    <li>✅ Hassle-free buying experience</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                    <p><strong>Email:</strong> sales@carhub.com</p>
+                    <p><strong>Hours:</strong> Mon-Fri 9AM-6PM, Sat 10AM-4PM</p>
+                    <p><strong>Location:</strong> 123 Main Street, Auto City, CA 90210</p>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 CarHub Used Cars. All rights reserved. | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
